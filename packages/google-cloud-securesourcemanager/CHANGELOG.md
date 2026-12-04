@@ -4,6 +4,16 @@
 
 [1]: https://pypi.org/project/google-cloud-securesourcemanager/#history
 
+## [0.6.5](https://github.com/googleapis/google-cloud-python/compare/google-cloud-securesourcemanager-v0.6.4...google-cloud-securesourcemanager-v0.6.5) (2026-12-04)
+
+
+### Features
+
+* declare Python3.15 support ([8775794](https://github.com/googleapis/google-cloud-python/commit/8775794508e17150023c8e7152543410014458bf))
+* update API sources and regenerate ([#18396](https://github.com/googleapis/google-cloud-python/issues/18396)) ([e9f8e59](https://github.com/googleapis/google-cloud-python/commit/e9f8e590b7b395e660cc5437535166dfb920d246))
+* update API sources and regenerate ([#19310](https://github.com/googleapis/google-cloud-python/issues/19310)) ([28423cb](https://github.com/googleapis/google-cloud-python/commit/28423cbf511804f64dd1e54c8dc60be31e33fe51))
+* update API sources and regenerate. ([e9f8e59](https://github.com/googleapis/google-cloud-python/commit/e9f8e590b7b395e660cc5437535166dfb920d246))
+
 ## [0.6.4](https://github.com/googleapis/google-cloud-python/compare/google-cloud-securesourcemanager-v0.6.3...google-cloud-securesourcemanager-v0.6.4) (2026-12-03)
 
 
